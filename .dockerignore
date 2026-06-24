@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+logs/
+documents/
+database/vector_db/
+models/
+.venv/
+venv/
+.git/

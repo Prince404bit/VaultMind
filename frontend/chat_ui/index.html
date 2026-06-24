@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VaultMind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon">🧠</div>
+            <div class="logo-name">VaultMind</div>
+            <div class="logo-tag">Private AI · Offline · Secure</div>
+        </div>
+        <nav>
+            <a href="/chat_ui/index.html" class="active">
+                <span>💬</span> Chat
+            </a>
+            <a href="/upload_ui/upload.html">
+                <span>📄</span> Documents
+            </a>
+            <a href="/source_viewer/sources.html">
+                <span>📚</span> Sources
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="status-dot">
+                <div class="dot"></div>
+                Server Online
+            </div>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <div>
+                <div class="topbar-title">AI Chat</div>
+                <div class="topbar-sub">Ask anything from your documents</div>
+            </div>
+            <div class="badge">🔒 100% Offline</div>
+        </div>
+
+        <div class="chat-box" id="chatBox">
+            <div class="welcome" id="welcome">
+                <div class="welcome-icon">🧠</div>
+                <h3>Welcome to VaultMind</h3>
+                <p>Upload your documents and ask questions. All answers are grounded in your files — nothing leaves your machine.</p>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <div class="input-wrap">
+                <input type="text" id="questionInput" placeholder="Ask a question about your documents..." autocomplete="off" />
+                <button class="send-btn" id="sendBtn" onclick="sendQuestion()">➤</button>
+            </div>
+            <div class="input-hint">Press Enter to send · Powered by Ollama · 100% local</div>
+        </div>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>

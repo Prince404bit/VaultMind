@@ -1,0 +1,43 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+AI systems are designed to perform tasks that normally require human intelligence.
+These tasks include learning, reasoning, problem-solving, perception, and language understanding.
+
+Machine Learning is a subset of Artificial Intelligence.
+Machine learning allows computers to learn from data without being explicitly programmed.
+There are three types of machine learning: supervised learning, unsupervised learning, and reinforcement learning.
+
+Deep Learning is a subset of machine learning that uses neural networks with many layers.
+Neural networks are inspired by the human brain structure.
+Deep learning is used in image recognition, speech recognition, and natural language processing.
+
+Python is the most popular programming language for AI and machine learning.
+Python has libraries like TensorFlow, PyTorch, and Scikit-learn for building AI models.
+
+A database is an organized collection of structured information stored electronically.
+SQL is a language used to communicate with databases.
+SQLite is a lightweight database that stores data in a single file on disk.
+
+RAM stands for Random Access Memory.
+RAM is a type of computer memory that is used to store data temporarily.
+RAM is volatile memory which means data is lost when the computer is turned off.
+More RAM means the computer can run more programs simultaneously.
+
+The CPU is the central processing unit of a computer.
+The CPU performs calculations and executes instructions.
+Modern CPUs have multiple cores which allow them to process multiple tasks at once.
+
+The internet is a global network of computers connected together.
+HTTP is the protocol used to transfer data over the internet.
+An API is an interface that allows two applications to communicate with each other.
+
+FastAPI is a modern Python web framework for building APIs.
+FastAPI is fast, easy to use, and automatically generates API documentation.
+FastAPI uses Python type hints to validate request and response data.
+
+A vector database stores data as mathematical vectors.
+Vector databases are used in AI applications for similarity search.
+ChromaDB is an open source vector database used for storing embeddings.
+
+An embedding is a numerical representation of text as a vector of numbers.
+Embeddings allow computers to understand the meaning and context of text.
+Similar sentences have similar embeddings — their vectors are close to each other.

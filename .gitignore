@@ -1,0 +1,16 @@
+.env
+learn.md
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+logs/
+models/
+documents/
+database/vector_db/
+.venv/
+venv/
+*.egg-info/
+.DS_Store

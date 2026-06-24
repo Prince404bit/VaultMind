@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VaultMind — Sources</title>
+    <link rel="stylesheet" href="/chat_ui/style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon">🧠</div>
+            <div class="logo-name">VaultMind</div>
+            <div class="logo-tag">Private AI · Offline · Secure</div>
+        </div>
+        <nav>
+            <a href="/chat_ui/index.html"><span>💬</span> Chat</a>
+            <a href="/upload_ui/upload.html"><span>📄</span> Documents</a>
+            <a href="/source_viewer/sources.html" class="active"><span>📚</span> Sources</a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="status-dot"><div class="dot"></div> Server Online</div>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <div>
+                <div class="topbar-title">Sources</div>
+                <div class="topbar-sub">Browse indexed document chunks</div>
+            </div>
+            <div class="badge">🔒 100% Offline</div>
+        </div>
+
+        <div class="page-wrap">
+            <div id="sourcesList">
+                <div class="empty-state">Loading sources...</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="sources.js"></script>
+</body>
+</html>

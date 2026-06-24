@@ -1,0 +1,13 @@
+fastapi==0.111.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+sqlalchemy==2.0.30
+pypdf2==3.0.1
+python-docx==1.1.0
+sentence-transformers==2.7.0
+chromadb==0.4.15
+ollama==0.2.0
+pyyaml==6.0.1
+python-dotenv==1.0.1
+pydantic==2.7.1
+loguru==0.7.2

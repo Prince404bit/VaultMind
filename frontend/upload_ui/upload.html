@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VaultMind — Documents</title>
+    <link rel="stylesheet" href="/chat_ui/style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon">🧠</div>
+            <div class="logo-name">VaultMind</div>
+            <div class="logo-tag">Private AI · Offline · Secure</div>
+        </div>
+        <nav>
+            <a href="/chat_ui/index.html"><span>💬</span> Chat</a>
+            <a href="/upload_ui/upload.html" class="active"><span>📄</span> Documents</a>
+            <a href="/source_viewer/sources.html"><span>📚</span> Sources</a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="status-dot"><div class="dot"></div> Server Online</div>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <div>
+                <div class="topbar-title">Documents</div>
+                <div class="topbar-sub">Upload and manage your knowledge base</div>
+            </div>
+            <div class="badge">🔒 100% Offline</div>
+        </div>
+
+        <div class="page-wrap">
+            <div class="drop-zone" id="dropZone">
+                <div class="drop-icon">📂</div>
+                <h3>Click to upload a document</h3>
+                <p>Supports PDF, TXT, DOCX · Max 50MB</p>
+                <input type="file" id="fileInput" accept=".pdf,.txt,.docx" hidden>
+            </div>
+
+            <div class="status-bar" id="statusBar"></div>
+
+            <div class="section-title">Uploaded Documents</div>
+            <div class="doc-list" id="docList">
+                <div class="empty-state">No documents yet. Upload one above.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="upload.js"></script>
+    <script>
+        document.getElementById("dropZone").addEventListener("click", () => {
+            document.getElementById("fileInput").click();
+        });
+        document.getElementById("fileInput").addEventListener("change", function () {
+            uploadFile(this);
+        });
+    </script>
+</body>
+</html>
